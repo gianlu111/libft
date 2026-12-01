@@ -97,7 +97,6 @@ int	main(void)
 | `ft_strchr` | Finds the first occurrence of a character in a string. |
 | `ft_strrchr` | Finds the last occurrence of a character in a string. |
 | `ft_strncmp` | Compares at most a given number of characters. |
-| `ft_memchr` | Searches a memory area for a byte. |
 | `ft_strnstr` | Searches for a substring within a bounded length. |
 | `ft_strdup` | Creates a copy of a string using newly allocated memory. |
 | `ft_substr` | Creates a newly allocated substring. |
@@ -142,6 +141,4 @@ The bonus API uses the `t_list` structure declared in `libft.h`. It contains a
 - [Memory management in C - CProgramming.com](https://www.cprogramming.com/tutorial/c-tutorial.html)
 
 AI was used as a development aid to organize the README structure and API
-description, and to identify areas that may need verification against the source
-files. It was not used to generate or replace the implementations in this
-library.
+description.
