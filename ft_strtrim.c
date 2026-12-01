@@ -11,7 +11,7 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-int	is_incharset(char c, const char *set)
+static int	is_incharset(char c, const char *set)
 {
 	while (*set && *set != c)
 		set++;
