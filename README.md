@@ -24,11 +24,7 @@ From the root of the repository, compile the mandatory library with:
 make
 ```
 
-This produces `libft.a`. To include the bonus linked-list functions, run:
-
-```sh
-make bonus
-```
+This produces `libft.a`. 
 
 The Makefile uses `cc` with `-Wall -Wextra -Werror`. Other available targets
 are:
@@ -117,7 +113,7 @@ int	main(void)
 
 ### Linked-list functions
 
-The bonus API uses the `t_list` structure declared in `libft.h`. It contains a
+The Linked-list API uses the `t_list` structure declared in `libft.h`. It contains a
 `void *content` field and a pointer to the next node.
 
 | Function | Description |
