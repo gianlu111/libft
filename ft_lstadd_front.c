@@ -13,9 +13,8 @@
 
 void	ft_lstadd_front(t_list **lst, t_list *new)
 {
-	t_list	*old_head;
-
-	old_head = *lst;
+	if (!new || !lst)
+		return ;
+	new->next = *lst;
 	*lst = new;
-	new->next = old_head;
 }
